@@ -1,65 +1,37 @@
-# Saiket-Internship-Projects
+# 🚀 SaiKet Systems — Internship Project Index
 
-# 🚀 Web Development Projects Portfolio
+This repository is an index of the web-development exercises completed as part of my **SaiKet Systems software-development internship**. Each exercise is maintained in its own repository.
 
-## 📌 Projects List
+## 📚 Project portfolio
 
-### 1️⃣ Loan EMI Calculator
-A Loan EMI calculator application.
+| Project | What it demonstrates | Source | Live version |
+| --- | --- | --- | --- |
+| **Loan EMI Calculator** | Input validation, financial formula implementation and theme switching | [Repository](https://github.com/Kanduriavinash/LOAN-EMI-Calculator) | [Open app](https://kanduriavinash.github.io/LOAN-EMI-Calculator/) |
+| **Simple Blog App** | Creating, rendering and deleting posts with browser storage | [Repository](https://github.com/Kanduriavinash/blog_app) | [Open app](https://kanduriavinash.github.io/blog_app/) |
+| **Weather App** | Fetch API, JSON response handling and weather display | [Repository](https://github.com/Kanduriavinash/Weather_api) | [Open app](https://kanduriavinash.github.io/Weather_api/) |
+| **Number Guessing Game** | Random number generation, conditional logic and user feedback | [Repository](https://github.com/Kanduriavinash/Number-guessing-game) | [Play game](https://kanduriavinash.github.io/Number-guessing-game/) |
+| **Contact Book** | Form handling, contact list rendering, search and deletion | [Repository](https://github.com/Kanduriavinash/Contact-book) | [Open app](https://kanduriavinash.github.io/Contact-book/) |
 
-- 📂 [Repository](https://github.com/Kanduriavinash/LOAN-EMI-Calculator) 
-- 🌐 [Live Demo](https://kanduriavinash.github.io/LOAN-EMI-Calculator/)
+## 🧰 Common technologies
 
----
-### 2️⃣ Simple Blog App
-A basic blog application that allows users to add and display blog posts dynamically.
+The exercises primarily use:
 
-- 📂 [Repository](https://github.com/Kanduriavinash/blog_app)
-- 🌐 [Live Demo](https://kanduriavinash.github.io/blog_app/)
----
+- HTML5 for structure
+- CSS3 for styling and responsive layouts
+- JavaScript for client-side logic and interaction
+- Browser APIs such as Fetch API and localStorage where required
+- GitHub Pages for static project hosting
 
-### 3️⃣ Weather Application (API Based)
-A web application that fetches and displays real-time weather data using an external API.
+Each project README contains its own setup instructions and notes about how its data is stored.
 
-- 📂 [Repository](https://github.com/Kanduriavinash/Weather_api)
-- 🌐 [Live Demo](https://kanduriavinash.github.io/Weather_api/)
+## 🎯 Purpose of this repository
 
----
-
-### 4️⃣ Number Guessing Game
-An interactive game where users guess a randomly generated number with hints provided.
-
-- 📂 [Repository](https://github.com/Kanduriavinash/Number-guessing-game)  
-- 🌐 [Live Demo](https://kanduriavinash.github.io/Number-guessing-game/)
-
----
-
-### 5️⃣ Simple Contact Book App
-A contact management application that allows users to add, search, view, and delete contacts.
-
-- 📂 [Repository](https://github.com/Kanduriavinash/Contact-book)
-- 🌐 [Live Demo](https://kanduriavinash.github.io/Contact-book/)
-
----
-\
-
-## 🎯 Purpose of This Repository
-
-This repository is created to:
-- Act as a **portfolio index**
-- Provide quick access to all project repositories
-- Showcase live demos for easily access.
-
----
+Use this repository as a **navigation page** for the internship work. The implementation, source files, and project-specific documentation live in the linked repositories.
 
 ## 👨‍💻 Author
 
-**Kanduri Avinash**
-
-- GitHub: https://github.com/Kanduriavinash
+**Kanduri Avinash** · [GitHub profile](https://github.com/Kanduriavinash)
 
 ---
 
-## 📄 Note
-
-Each project repository contains its own detailed README and source code.
+Explore each project repository for its source code, features, and local run instructions.
